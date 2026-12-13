@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROPERTY SOLUTION | Premium Real Estate Pakistan</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #080808;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background: linear-gradient(
+        rgba(0,0,0,.72),
+        rgba(0,0,0,.75)
+    ), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d4af37;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 30px;
+    background: #d4af37;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section-title {
+    color: #d4af37;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 35px 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.about {
+    background: #191919;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.9;
+}
+
+.contact {
+    background: #101010;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #080808;
+    color: #aaa;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    header {
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PROPERTY SOLUTION</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Find Your <span>Dream Property</span></h1>
+
+        <p>
+        Your trusted real estate partner in Park View City,
+        Lahore and across Pakistan. Buy, sell and invest
+        with confidence.
+        </p>
+
+        <a class="btn"
+        href="https://wa.me/923454714535">
+        Explore Properties
+        </a>
+    </div>
+</div>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <p class="subtitle">
+    Complete real estate solutions for your property needs.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Residential Plots</h3>
+            <p>Buy and sell residential plots in prime locations.</p>
+        </div>
+
+        <div class="card">
+            <h3>Houses</h3>
+            <p>Find your ideal home or sell your existing property.</p>
+        </div>
+
+        <div class="card">
+            <h3>Commercial Properties</h3>
+            <p>Explore commercial real estate opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Investment Consultancy</h3>
+            <p>Get assistance with your real estate investment decisions.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About PROPERTY SOLUTION</h2>
+
+    <p>
+    PROPERTY SOLUTION is a professional real estate business
+    based in Park View City, Lahore, Pakistan.
+
+    We specialize in residential plots, houses, commercial
+    properties and real estate investment consultancy.
+
+    Our mission is to provide reliable property solutions
+    with transparency, trust and professionalism.
+
+    Your Property, Our Priority.
+    </p>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <p class="subtitle">
+    Looking to buy, sell or invest in property?
+    Let's talk!
+    <br><br>
+    📍 Park View City, Lahore, Pakistan
+    <br><br>
+    📞 03454714535
+    </p>
+
+    <a class="btn"
+    href="https://wa.me/923454714535">
+    Contact Us on WhatsApp
+    </a>
+</section>
+
+<footer>
+    © 2026 PROPERTY SOLUTION.
+    All Rights Reserved.
+    <br><br>
+    Your Property, Our Priority.
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/923454714535"
+target="_blank">
+WhatsApp Us
+</a>
+
+</body>
+</html>
